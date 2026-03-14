@@ -65,11 +65,13 @@ sudo python3 sniffer.py
 ## Example Output
 
 ==============================
+```
 Protocol : TCP
 Source IP : 192.168.0.118
 Source Port : 46786
 Destination IP : 142.250.201.110
 Destination Port : 443
+```
 ==============================
 
 --------------------------------------------------
@@ -77,9 +79,11 @@ Destination Port : 443
 ## Disclaimer
 
 This project is created for educational and ethical cybersecurity
+
 learning purposes only. Do not use it on networks without permission.
 
 --------------------------------------------------
 
 Author: Muhammad Furqan
+
 Cyber Security Intern - CodeAlpha
